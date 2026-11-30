@@ -147,3 +147,54 @@ h1{font-size:clamp(42px,5.7vw,83px);line-height:.99;letter-spacing:-.055em;font-
 
 /* E-postliste – samme typografi og skiljelinjer som forsiden. */
 .front-mailing{display:flex;align-items:center;justify-content:space-between;gap:16px 30px;flex-wrap:wrap;border-top:1px solid var(--line);padding:24px 0 32px}.front-mailing h2{font-size:20px;margin-bottom:6px}.front-mailing p{font-size:15px;color:var(--muted)}.mailing-list .actions{margin:20px 0}.mailing-list p+p{margin-top:14px}
+
+
+/* T-skjorter og patch */
+
+.merch-section {
+    margin-top: 3rem;
+    padding-top: 2rem;
+    border-top: 1px solid var(--line);
+}
+
+.merch-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem;
+    margin: 1.5rem 0;
+}
+
+.merch-grid figure {
+    margin: 0;
+}
+
+.merch-grid img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.merch-grid figcaption {
+    margin-top: 0.5rem;
+    color: var(--muted);
+}
+
+.merch-price {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--accent);
+}
+
+.merch-patch {
+    display: block;
+    width: 100%;
+    max-width: 280px;
+    height: auto;
+    margin: 1.5rem 0;
+}
+
+@media (max-width: 600px) {
+    .merch-grid {
+        grid-template-columns: 1fr;
+    }
+}
