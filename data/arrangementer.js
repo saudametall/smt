@@ -172,3 +172,78 @@ window.SMT_ARRANGEMENTER.push(...[
     "description": "Sauda Metall- og Tungrocklag inviterer til årets råeste julebord! Vi byr på mat, konsert med Blodørn og et blikk på første år med metal-gjengen i Sauda. Vi starter kvelden med tapas kl. 19. For at vi skal kunne servere mat, trenger vi minimum 10 påmeldte til middagen. Opprinnelig pris for middag: 440 kr. Hvis du ikke har anledning til å være med på mat fra kl. 19, er du likevel velkommen til Blodørn-konsert kl. 20:30. Vi gleder oss!"
   }
 ]);
+// Historiske arrangementer 2025. Lim inn én gang nederst i data/arrangementer.js.
+window.SMT_ARRANGEMENTER.push(...[
+  {
+    "id": "system-of-a-down-2025-01-24",
+    "title": "Metallkveld med tema: System of a Down",
+    "date": "2025-01-24",
+    "time": "19:00",
+    "venue": "Alfred, 2. etasje",
+    "description": "Energi, kaos og udødelige hits! Metallgjengen i Sauda sparker i gang 2025 med en hyllest til System of a Down – et band som har rekruttert mange metallhoder og som hadde stor innflytelse på sjangeren! Finn frem SOAD-merchen din, ta med deg vennene dine, og bli med på felles headbanging til klassikere som Chop Suey, Toxicity og B.Y.O.B. Gratis inngang."
+  },
+  {
+    "id": "saudametallen-2025-02-21",
+    "title": "Metallkveld med tema: En hyllest til Saudametallen",
+    "date": "2025-02-21",
+    "time": "19:00",
+    "venue": "Alfred",
+    "description": "Det er klart for vinterferie og vi hyller Saudametallen! Mr. Saudametall himself Svein Terje Solvang byr på blant annet spillelister med kjente og ukjente låter, bakgrunn for ulike låter og intervjuer. Gratis inngang! Mulighet for å hente T-skjorter for alle som har meldt seg inn og betalt medlemskapet for 2025."
+  },
+  {
+    "id": "gjenklang-heimfall-2025-04-18",
+    "title": "Gjenklang fra Heimfall Metallkraft 2025",
+    "date": "2025-04-18",
+    "time": "19:30",
+    "venue": "Alfred, 2. etasje",
+    "description": "Hører du fortsatt gitarriffene? Kjenner du basstromma i brystet og stemningen i folkemengden? Bli med på Gjenklang fra Heimfall Metallkraft 2025 på Alfred! Vi inviterer alle festivaldeltakere, frivillige og metallentusiaster til en kveld der vi gjenopplever festivalen med liveopptak, deler våre beste (og villeste) festivalminner og diskuterer hvordan vi kan gjøre Heimfall Metallkraft enda mer massivt neste år. Ta med historier og ideer."
+  },
+  {
+    "id": "sommeravslutning-2025-06-20",
+    "title": "Sommeravslutning for Sauda Metall- og Tungrocklag",
+    "date": "2025-06-20",
+    "time": "19:30",
+    "venue": "Alfred, 2. etasje",
+    "description": "Siste metallkveld før sommeren! Hold av datoen! Sauda Metall- og Tungrocklag inviterer til årets siste metallkveld før sommerferien. Tema: Rock’n’roll. Få på deg rockeklærne og ta med deg metallhodet ditt, her blir det garantert topp stemning!"
+  },
+  {
+    "id": "bandslipp-ozzy-2025-08-29",
+    "title": "Metallkveld: Bandslipp for Heimfall Metallkraft 2026 + Ozzy-hyllest",
+    "date": "2025-08-29",
+    "time": "19:30",
+    "venue": "Alfred, 2. etasje",
+    "description": "Den aller første Heimfall Metallkraft ble en suksess. Neste års utgave blir enda større og råere: Metallfestivalen i Sauda utvides til to dager! Denne kvelden avslører Sigbjørn Johnsen Nordvik hvilke band som kommer til å spille på Heimfall Metallkraft 2026. I tillegg kommer vi til å spille mye Ozzy og Black Sabbath for å hedre mørkets prins."
+  },
+  {
+    "id": "metalheads-against-bullying-2025-09-26",
+    "title": "Metallkveld: Metalheads Against Bullying + Bråtsverk-konsert",
+    "date": "2025-09-26",
+    "time": "18:00",
+    "venue": "Alfred, 2. etasje",
+    "description": "I forkant av Verdensdagen for psykisk helse kombinerer vi blytunge riff og viktige budskap. Metalheads Against Bullying (MAB) kommer for å fortelle om sitt arbeid mot mobbing og trakassering, og for å vise hvordan det tolerante metallmiljøet kan være en kilde til fellesskap og aksept for mangfold. Etter foredraget blir det konsert med vårt eget husband Bråtsverk, som serverer Saudametall rett fra kjelleren. Gratis inngang. Ingen påmelding. Åpent for alle frem til Bråtsverks konsert er over (senest kl. 21:30), 18-årsgrense etterpå."
+  },
+  {
+    "id": "goatmilker-2025-10-31",
+    "title": "Metallkveld: Konsert med GOATMILKER",
+    "date": "2025-10-31",
+    "time": "19:30",
+    "venue": "Alfred, 2. etasje",
+    "description": "Denne kvelden kommer Goatmilker fra Bergen til Sauda for å spille konsert! Goatmilker med artistens egne ord: Goatmilker er harde gitarriff krydret med dissonante partier, tostemte gitarer og punkete energi. Dystopiske tekster blir formidlet gjennom en melodiøs vokal som står i kontrast til det aggressive uttrykket. Med første album under beltet kan vi love dere en real fest! Så når geitene skal slippes løs i Sauda er det bare å chugge et glass geitemelk og komme seg til Alfred for å lage et realt GEITEHELVETE!"
+  },
+  {
+    "id": "tilbake-til-braket-2025-11-28",
+    "title": "Metallkveld: Tilbake til bråket, Sauda-rocken på 70-, 80- og 90-tallet",
+    "date": "2025-11-28",
+    "time": "19:30",
+    "venue": "Alfred, 2. etasje",
+    "description": "Før Ulvhedner. Før Sauda Metall- og Tungrocklag. Før Heimfall. Denne kvelden tar vi et dykk inn i Sauda-rocken fra 70-, 80- og tidlig 90-tall. To av ildsjelene fra rockemiljøet i Sauda, Nilsemann og Åge, kommer for å dele historier og minner fra tiden før internett og streaming. Kanskje får vi også høre noen gamle riff fra en støvete kjeller? Gratis inngang."
+  },
+  {
+    "id": "metalljulebord-2025-12-19",
+    "title": "METALLJULEBORD: Kapellmester Solvang m/venner spiller julen ut",
+    "date": "2025-12-19",
+    "time": "18:30–23:45",
+    "venue": "Sauda",
+    "description": "Vi avslutter året med et rått program! Først tar vi en liten videotur gjennom alt vi har fått til i 2025 – de gode riffene, de skeive akkordene og de sterke kveldene. Deretter kommer kveldens høydepunkt: Kapellmester Solvang med venner ringer julen ut. Mr. Saudametall har samlet et lite «husorkester» av både villmenn og vise menn. Det blir musikalske innslag fra ulike deler av metallmiljøet vårt, levert med glimt i øya og akkurat nok kaos til at du kjenner at du lever. På menyen står Meaw’s thaimat. Opprinnelig pris: 350 kr. Velkommen til en lun og høylytt avslutning på metallåret hos oss."
+  }
+]);
