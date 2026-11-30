@@ -28,7 +28,7 @@ window.SMT_HEIMFALL = {
           "price": "813 kr"
         }
       ],
-      "poster": "",
+      "poster": "assets/heimfall-2027.jpg",
       "days": [
         {
           "date": "2027-03-12",
