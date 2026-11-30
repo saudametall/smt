@@ -39,7 +39,8 @@ window.SMTBands = [
     "description": "Slagget fra metallet."
   },
   {
-    "name": "Svartedauden"
+    "name": "Svartedauden",
+    "description": "Folksvartmetall av ungdommane Kriståffer Næss Årthun og Sophia Hystad."
   },
   {
     "name": "Vardeild",
