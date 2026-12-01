@@ -1,6 +1,6 @@
-# SMT – Monolitt
+# SMT nettside
 
-Vedlikeholdsveiledning – oppdatert 1. desember 2026.
+Oppdatert 1. desember 2026.
 
 Publisert nettside: https://saudametall.github.io/smt/  
 Repositorium: https://github.com/saudametall/smt
