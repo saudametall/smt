@@ -149,7 +149,7 @@
     if(e.lead)for(const text of e.lead.split('\n\n'))copy.append(node('p',text,'lead'));
     if(e.ticketNote)copy.append(node('p',e.ticketNote,'festival-ticket-note'));
     if(e.ageLimit)copy.append(node('p','Aldersgrense: '+e.ageLimit+' år','festival-age'));
-    if(!past && !over && e.ticketUrl){const a=node('a','Kjøp billetter ↗','button primary festival-ticket');a.href=e.ticketUrl;a.target='_blank';a.rel='noopener noreferrer';copy.append(a);}
+    if(!past && !over && e.ticketUrl){const a=node('a','Kjøp billetter ↗\uFE0E','button primary festival-ticket');a.href=e.ticketUrl;a.target='_blank';a.rel='noopener noreferrer';copy.append(a);}
     if(!past && over)copy.append(node('p','Festivalen er avsluttet.','festival-doors'));
     if(e.prices?.length){copy.append(node(past?'h3':'h2',past||over?'Billettpriser (historisk informasjon)':'Billettpriser','festival-price-title'));const dl=priceList(e.prices);dl.classList.add('festival-prices');e.prices.forEach((p,i)=>{if(p.note)dl.children[i].querySelector('dt').append(node('small',p.note));});copy.append(dl);}
     intro.append(copy);const poster=festivalPoster(e,past);if(poster)intro.append(poster);block.append(intro);
@@ -212,7 +212,7 @@
     front.replaceChildren();upcoming.replaceChildren();archive.replaceChildren();
     if(future.length){
       const e=future[0], title=node('h2',e.title);title.id='event-title';
-      const link=node('a',null,'event-link'), info=node('div'), arrow=node('span','↗','large-arrow');
+      const link=node('a',null,'event-link'), info=node('div'), arrow=node('span','↗\uFE0E','large-arrow');
       link.href='#arrangement';arrow.setAttribute('aria-hidden','true');
       info.append(title,node('p',metadata(e),'front-event-meta'));
       if(e.summary)info.append(node('p',e.summary,'front-event-summary'));
@@ -220,7 +220,7 @@
       const registrationOpen=e.registration && (!e.registration.deadline || e.registration.deadline>=today);
       if(e.registration?.deadline>=today)front.append(node('p','Påmeldingsfrist '+dateText(e.registration.deadline),'event-deadline'));
       const details=node('a',registrationOpen?'Se program og påmelding':'Se arrangementsinformasjon','text-link event-details');details.href='#arrangement';
-      const detailArrow=node('span','↗');detailArrow.setAttribute('aria-hidden','true');details.append(detailArrow);front.append(details);
+      const detailArrow=node('span','↗\uFE0E');detailArrow.setAttribute('aria-hidden','true');details.append(detailArrow);front.append(details);
     }
     else{const title=node('h2','Ingen kommende arrangementer');title.id='event-title';front.append(title);}
     if(future.length)for(const e of future)upcoming.append(eventArticle(e,false,today));else upcoming.append(node('p','Ingen kommende arrangementer er lagt inn.','lead'));
@@ -281,7 +281,7 @@
         const services = node('div', null, 'directory-links');
         for (const [key, label] of [['spotify', 'Spotify'], ['bandcamp', 'Bandcamp'], ['youtube', 'YouTube']]) {
           if (!band[key]) continue;
-          const link = node('a', label + ' ↗', 'directory-link');
+          const link = node('a', label + ' ↗\uFE0E', 'directory-link');
           link.href = band[key]; link.target = '_blank'; link.rel = 'noopener noreferrer';
           link.setAttribute('aria-label', band.name + ' på ' + label + ' (åpnes i ny fane)');
           services.append(link);
