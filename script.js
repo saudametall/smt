@@ -222,8 +222,8 @@
       const details=node('a',registrationOpen?'Se program og påmelding':'Se arrangementsinformasjon','text-link event-details');details.href='#arrangement';
       const detailArrow=node('span','↗\uFE0E');detailArrow.setAttribute('aria-hidden','true');details.append(detailArrow);front.append(details);
     }
-    else{const title=node('h2','Ingen kommende arrangementer');title.id='event-title';front.append(title);}
-    if(future.length)for(const e of future)upcoming.append(eventArticle(e,false,today));else upcoming.append(node('p','Ingen kommende arrangementer er lagt inn.','lead'));
+    else{const title=node('h2','Neste metallkveld annonseres snart.');title.id='event-title';front.append(title);}
+    if(future.length)for(const e of future)upcoming.append(eventArticle(e,false,today));else upcoming.append(node('p','Nye arrangementer legges ut fortløpende. Følg med!','lead'));
     if(past.length) {
       const years = new Map();
       for(const e of past) {
