@@ -217,3 +217,85 @@ h1{font-size:clamp(42px,5.7vw,83px);line-height:.99;letter-spacing:-.055em;font-
 
 /* Om SMT – avstand mellom avsnitt */
 .about-text > p + p { margin-top: 16px; }
+
+
+/* Saudametall – Spotify-spilleliste */
+
+.playlist-card {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    padding: 24px;
+    margin: 24px 0 36px;
+    background: #191918;
+    border: 1px solid var(--line, #343431);
+    text-decoration: none;
+    color: inherit;
+    transition: border-color 0.2s, background 0.2s;
+}
+
+.playlist-card:hover,
+.playlist-card:focus-visible {
+    border-color: var(--accent);
+    background: #212120;
+}
+
+.playlist-icon {
+    width: 56px;
+    height: 56px;
+    flex-shrink: 0;
+    color: var(--accent);
+}
+
+.playlist-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.playlist-info h2 {
+    font-size: 22px;
+    margin: 0 0 6px;
+}
+
+.playlist-info p {
+    font-size: 16px;
+    color: var(--muted);
+    margin: 0 0 8px;
+}
+
+.playlist-service {
+    font-size: 13px;
+    color: var(--accent);
+}
+
+.playlist-arrow {
+    font-size: 30px;
+    color: var(--accent);
+    flex-shrink: 0;
+}
+
+/* Mobiltilpasning */
+
+@media (max-width: 600px) {
+    .playlist-card {
+        gap: 16px;
+        padding: 18px;
+    }
+
+    .playlist-icon {
+        width: 40px;
+        height: 40px;
+    }
+
+    .playlist-info h2 {
+        font-size: 20px;
+    }
+
+    .playlist-info p {
+        font-size: 14px;
+    }
+
+    .playlist-arrow {
+        font-size: 24px;
+    }
+}
