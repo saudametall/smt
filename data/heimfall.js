@@ -41,7 +41,7 @@ window.SMT_HEIMFALL = {
             },
             {
               "name": "Ormabol",
-              "description": "Pagan metal fra Fitjar inspirert av gamle myter, sagn og folketoner. Musikk som vekker din indre hedning."
+              "description": "Pagan metal fra Fitjar inspirert av gamle myter, sagn og folketoner."
             },
             {
               "name": "Drakar",
@@ -53,7 +53,7 @@ window.SMT_HEIMFALL = {
             },
             {
               "name": "Deception",
-              "description": "Symfonisk death metal fra Stavanger. Brutal teknikk, knusende riff og enorme arrangement."
+              "description": "Symfonisk death metal fra Stavanger."
             }
           ]
         },
@@ -64,11 +64,11 @@ window.SMT_HEIMFALL = {
           "bands": [
             {
               "name": "Hoggormr",
-              "description": "Nystarta Sauda-band som serverer svart thrash med skitne riff og fullt trøkk."
+              "description": "Svart thrash fra Sauda."
             },
             {
               "name": "Some Bad Days",
-              "description": "Hardtslående rock fra Bergen med blytunge 70-tallsriff, grove gitarer og et liveshow som må oppleves på maks volum."
+              "description": "Hard rock fra Bergen med røtter i 70-tallet."
             },
             {
               "name": "Blodørn",
@@ -76,15 +76,15 @@ window.SMT_HEIMFALL = {
             },
             {
               "name": "Autonomie",
-              "description": "Ungt thrash metal-band fra Stavanger. Rå energi, teknisk riffing og allerede turné med Kvelertak på CV-en."
+              "description": "Ungt thrash metal-band fra Stavanger. Har turnert med Kvelertak."
             },
             {
               "name": "Tessia",
-              "description": "Progressiv og melodisk death metal fra Bergen. Knusende growl, vakker cleanvokal og mørke melodier."
+              "description": "Progressiv og melodisk death metal fra Bergen. Veksler mellom growl og ren vokal."
             },
             {
               "name": "Helheim",
-              "description": "Bergenske pionerer innen viking/black metal. Over 30 år med rå ekstremmetall, norrøn atmosfære og progressive innslag."
+              "description": "Bergenske pionerer innen viking/black metal. Over 30 år med ekstremmetall, norrøn tematikk og progressive innslag."
             }
           ]
         }

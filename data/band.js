@@ -30,7 +30,7 @@ window.SMTBands = [
   },
   {
     "name": "Hoggormr",
-    "description": "Svartna trash fra innerst i Ryfylke",
+    "description": "Svartna thrash fra innerst i Ryfylke",
     "bandcamp": "https://hoggormr.bandcamp.com/album/ut-av-skygge-inn-i-eld",
     "spotify": "https://open.spotify.com/artist/1XvRWrdeNHPvdtGl8ai3rD"
   },
