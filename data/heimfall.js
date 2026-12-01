@@ -37,7 +37,7 @@ window.SMT_HEIMFALL = {
           "bands": [
             {
               "name": "Bråtsverk",
-              "description": "Husbandet til Sauda Metall- og Tungrocklag i ny drakt. Mørk, fengende metal med vokal som spenner fra det vakre til det brutale."
+              "description": "Husbandet til Sauda Metall- og Tungrocklag i ny drakt. Mørk, fengende metal."
             },
             {
               "name": "Ormabol",
@@ -64,7 +64,7 @@ window.SMT_HEIMFALL = {
           "bands": [
             {
               "name": "Hoggormr",
-              "description": "Svart thrash fra Sauda."
+              "description": "Svartna thrash fra Sauda."
             },
             {
               "name": "Some Bad Days",
@@ -72,7 +72,7 @@ window.SMT_HEIMFALL = {
             },
             {
               "name": "Blodørn",
-              "description": "Svartmetall. Bakkadalen, Sauda."
+              "description": "Kompromisslaus, god, gammel svartmetall forma i Bakkadalen i Sauda."
             },
             {
               "name": "Autonomie",
