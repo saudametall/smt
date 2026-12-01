@@ -72,7 +72,17 @@ window.SMT_ARRANGEMENTER = [
 // Historiske arrangementer 2023–2024. Lim inn én gang nederst i data/arrangementer.js.
 window.SMT_ARRANGEMENTER.push(...[
   {
-    "id": "smt-forste-mote-2023",
+    "id": "smt-forste-mote-2023",    
+    "media": [
+        {
+            "type": "image",
+            "src": "bilde01.jpg"
+        },
+        {
+            "type": "image",
+            "src": "bilde02.jpg"
+        }
+    ],
     "title": "SMTs aller første møte",
     "date": "2023-12-16",
     "time": "",
