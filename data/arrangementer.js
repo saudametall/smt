@@ -30,7 +30,7 @@ window.SMT_ARRANGEMENTER = [
       },
       {
         "name": "Ulvhedner",
-        "description": "Melodisk svartmetall inspirert av generasjoners slit på gårdene. Fjøsmetall."
+        "description": "Melodisk svartmetall inspirert av generasjoners slit på gårdene. Fjosmetall."
       }
     ],
     "lineupNote": "… Og kanskje noe attåt!",
