@@ -198,3 +198,19 @@ h1{font-size:clamp(42px,5.7vw,83px);line-height:.99;letter-spacing:-.055em;font-
         grid-template-columns: 1fr;
     }
 }
+
+/* Forenklet forside */
+
+#heim .front-grid {
+    grid-template-columns: 1fr;
+}
+
+#heim .upcoming {
+    padding-right: 0;
+}
+
+@media (min-width: 761px) {
+    #heim .quick-links {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
