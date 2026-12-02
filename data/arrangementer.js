@@ -347,7 +347,7 @@ window.SMT_ARRANGEMENTER.push(...[
     "media": [
     {
         "type": "image",
-        "src": "bilde-01.jpeg"
+        "src": "bilde-01.jpg"
     }
 ],
     "title": "Metallkveld: Konsert med RIOTER",
