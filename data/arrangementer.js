@@ -336,6 +336,13 @@ window.SMT_ARRANGEMENTER.push(...[
   },
   {
     "id": "ungdomsband-2026-10-30",
+    "media": [
+    {
+        "type": "video",
+        "src": "video-01.mp4",
+        "caption": "Svartedauden og Haemorrhagia, 30. oktober 2026"
+    }
+],
     "title": "Metallkveld: Konserter med to ungdomsband!",
     "date": "2026-10-30",
     "time": "19:30",
