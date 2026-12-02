@@ -18,7 +18,7 @@ window.SMT_ARRANGEMENTER = [
       },
       {
         "name": "Vardeild",
-        "description": "Historier om folk i ei bygd. Naturen ser på. Svartmetall. Scenedebut."
+        "description": "Historier om folk i ei bygd. Naturen ser på, men dømmer ingen. Svartmetall."
       },
       {
         "name": "Kauk",
