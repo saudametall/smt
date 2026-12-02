@@ -54,6 +54,24 @@ window.SMT_ARRANGEMENTER = [
   },
   {
     "id": "hoggormr-debutalbum-2026",
+"media": [
+    {
+        "type": "image",
+        "src": "bilde-01.jpg"
+    },
+    {
+        "type": "image",
+        "src": "bilde-02.jpg"
+    },
+    {
+        "type": "image",
+        "src": "bilde-03.jpg"
+    },
+    {
+        "type": "image",
+        "src": "bilde-04.jpg"
+    }
+],
     "title": "Debutalbumslipp med Hoggormr",
     "date": "2026-11-20",
     "time": "19:30",
