@@ -340,6 +340,6 @@ window.SMT_ARRANGEMENTER.push(...[
     "date": "2026-10-30",
     "time": "19:30",
     "venue": "Alfred",
-    "description": "Ungdomsband på scenen! Denne metallkvelden blir det konsert med to ungdomsband: Svartedauden og Haemorrhagia! Svartedauden byr på en miks av tungrock og metall fra ulike hjørner av sjangeren. På kulturskolens konserter har vi hørt Linkin Park, Ozzy Osbourne, Sepultura og Pantera fra denne gjengen! Haemorrhagia går betydelig hardere til verks med brutal death metal. Fellesnevneren? Sophia Hystad, selvfølgelig! Kom og støtt ungdommen! Åpent for alle, 18-årsgrense fra kl. 22:00."
+    "description": "Ungdomsband på scenen! Denne metallkvelden blir det konsert med to ungdomsband: Svartedauden og Haemorrhagia! Svartedauden byr på en miks av tungrock og metall fra ulike hjørner av sjangeren. På kulturskolens konserter har vi hørt Linkin Park, Ozzy Osbourne, Sepultura og Pantera fra denne gjengen, men vi hører at de også lager egen folksvartmetall! Haemorrhagia går hardt til verks med brutal death metal. Fellesnevneren? Sophia Hystad, selvfølgelig! Kom og støtt ungdommen! Åpent for alle, 18-årsgrense fra kl. 22:00."
   }
 ]);
