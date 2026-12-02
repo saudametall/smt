@@ -53,7 +53,11 @@ window.SMTBands = [
     "spotify": "https://open.spotify.com/artist/0NOyweRwsXuqn1ToT1EVuy"
   },
   {
-    "name": "Gilde Aggro Punk/Takras",
+    "name": "Gilde Aggro Punk",
+    "historical": true
+  },
+  {
+    "name": "Takras",
     "historical": true
   }
 ];
