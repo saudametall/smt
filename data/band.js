@@ -44,7 +44,7 @@ window.SMTBands = [
   },
   {
     "name": "Vardeild",
-    "description": "Historier om folk i ei bygd. Naturen ser på. Svartmetall."
+    "description": "Historier om folk i ei bygd. Naturen ser på, men dømmer ingen. Svartmetall."
   },
   {
     "name": "Drylar",
