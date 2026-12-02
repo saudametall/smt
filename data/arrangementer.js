@@ -321,6 +321,13 @@ window.SMT_ARRANGEMENTER.push(...[
   },
   {
     "id": "ulvhedner-sommeravslutning-2026-06-12",
+        "media": [
+    {
+        "type": "video",
+        "src": "video-01.mp4",
+        "caption": "Husbandet Bråtsverk covrer Ulvhedner, 12. juni 2026"
+    }
+],
     "title": "Metallkveld: Sommeravslutning med nytt Ulvhedner-album og konsert",
     "date": "2026-06-12",
     "time": "18:00",
@@ -337,6 +344,12 @@ window.SMT_ARRANGEMENTER.push(...[
   },
   {
     "id": "rioter-konsert-2026-09-18",
+    "media": [
+    {
+        "type": "image",
+        "src": "bilde-01.jpeg"
+    }
+],
     "title": "Metallkveld: Konsert med RIOTER",
     "date": "2026-09-18",
     "time": "19:30",
