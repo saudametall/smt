@@ -57,19 +57,19 @@ window.SMT_ARRANGEMENTER = [
 "media": [
     {
         "type": "image",
-        "src": "bilde-01.jpg"
+        "src": "bilde-01.jpeg"
     },
     {
         "type": "image",
-        "src": "bilde-02.jpg"
+        "src": "bilde-02.jpeg"
     },
     {
         "type": "image",
-        "src": "bilde-03.jpg"
+        "src": "bilde-03.jpeg"
     },
     {
         "type": "image",
-        "src": "bilde-04.jpg"
+        "src": "bilde-04.jpeg"
     }
 ],
     "title": "Debutalbumslipp med Hoggormr",
@@ -94,11 +94,11 @@ window.SMT_ARRANGEMENTER.push(...[
     "media": [
         {
             "type": "image",
-            "src": "bilde01.jpg"
+            "src": "bilde01.jpeg"
         },
         {
             "type": "image",
-            "src": "bilde02.jpg"
+            "src": "bilde02.jpeg"
         }
     ],
     "title": "SMTs aller første møte",
