@@ -293,6 +293,13 @@ window.SMT_ARRANGEMENTER.push(...[
   },
   {
     "id": "blodorn-albumslipp-2026-02-27",
+    "media": [
+    {
+        "type": "image",
+        "src": "bilde-01.jpeg"
+    }
+],
+
     "title": "Metallkveld: Albumslipp med Blodørn",
     "date": "2026-02-27",
     "time": "19:30",
