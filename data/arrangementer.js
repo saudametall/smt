@@ -268,6 +268,13 @@ window.SMT_ARRANGEMENTER.push(...[
   },
   {
     "id": "metalljulebord-2025-12-19",
+            "media": [
+    {
+        "type": "video",
+        "src": "video-01.mp4",
+        "caption": "Julebordskavalkade, 19. desember 2025"
+    }
+],
     "title": "METALLJULEBORD: Kapellmester Solvang m/venner spiller julen ut",
     "date": "2025-12-19",
     "time": "18:30–23:45",
