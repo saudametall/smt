@@ -34,7 +34,7 @@ window.SMT_ARRANGEMENTER = [
         "description": "Melodisk svartmetall inspirert av generasjoners slit på gårdene. Fjosmetall."
       }
     ],
-    "lineupNote": "… Og kanskje noe attåt!",
+    "lineupNote": "… Og kanskje nåke attåt!",
     "registration": {
       "deadline": "2026-12-15",
       "vipps": "956489",
