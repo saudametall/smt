@@ -299,3 +299,15 @@ h1{font-size:clamp(42px,5.7vw,83px);line-height:.99;letter-spacing:-.055em;font-
         font-size: 24px;
     }
 }
+
+/* Arrangementsplakater */
+.event-poster {
+    max-width: 600px;
+    margin: 0 0 26px;
+}
+
+.event-poster img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
