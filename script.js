@@ -168,7 +168,35 @@
     const article = node('article',null,past?'event-article archive-body':'event-article content-block');
     if(e.isFestival){article.append(festivalDetails(e,true,today));const gallery=eventGallery(e);if(gallery)article.append(gallery);return article;}
     if(!past) article.append(node('h2',e.title,'event-heading'),node('p',metadata(e),'event-metadata'));
-    if(e.lead) article.append(node('p',e.lead,'lead'));
+        // Arrangementsplakat – vises både under Arrangement og i arkivet.
+    if (e.poster) {
+      const url = mediaPath(e, {src: e.poster});
+
+      if (url) {
+        const figure = node('figure', null, 'event-poster');
+        const button = node('button', null, 'media-image-button');
+        button.type = 'button';
+        button.setAttribute('aria-label', 'Åpne arrangementsplakat');
+
+        const img = node('img');
+        img.alt = 'Arrangementsplakat: ' + e.title;
+        img.loading = 'lazy';
+        img.decoding = 'async';
+
+        img.addEventListener('error', () => {
+          figure.hidden = true;
+        });
+
+        button.addEventListener('click', () => {
+          openPhoto([{url, alt: img.alt}], 0, button);
+        });
+
+        button.append(img);
+        figure.append(button);
+        article.append(figure);
+        img.src = url;
+      }
+    }if(e.lead) article.append(node('p',e.lead,'lead'));
     if(e.description) article.append(node('p',e.description));
     if(e.lineup?.length) {
       const block=node('section',null,'content-block lineup'); block.append(node('h3','Lineup'));
