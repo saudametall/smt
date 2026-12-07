@@ -4,6 +4,7 @@
 window.SMT_ARRANGEMENTER = [
   {
     "id": "metalljulebord-2026",
+    "poster": "plakat.png",
     "title": "Metalljulebord: Kapellmester Solvang er tilbake",
     "date": "2026-12-18",
     "time": "19:00",
