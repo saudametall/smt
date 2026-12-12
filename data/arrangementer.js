@@ -49,7 +49,7 @@ window.SMT_ARRANGEMENTER = [
         }
       ],
       "instructions": "Merk betalingen med navn og eventuelle allergier eller matpreferanser.",
-      "menu": "I år holder vi menyen enkel og god: PIZZA!",
+      "menu": "I år holder vi menyen enkel og god: PIZZA + nåke godt i glaset!",
       "freeEntry": "Vil du ikke ha mat? Null problem! Det er helt gratis å stikke innom og få med seg konsertene!"
     }
   },
