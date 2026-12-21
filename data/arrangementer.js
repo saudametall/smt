@@ -4,7 +4,13 @@
 window.SMT_ARRANGEMENTER = [
   {
     "id": "metalljulebord-2026",
-    "poster": "plakat.png",
+    "media": [
+      {
+        "type": "video",
+        "src": "video-01.mp4",
+        "caption": "Metalljulebordet 18. desember 2026"
+      }
+    ],
     "title": "Metalljulebord: Kapellmester Solvang er tilbake",
     "date": "2026-12-18",
     "time": "19:00",
@@ -55,24 +61,24 @@ window.SMT_ARRANGEMENTER = [
   },
   {
     "id": "hoggormr-debutalbum-2026",
-"media": [
-    {
+    "media": [
+      {
         "type": "image",
         "src": "bilde-01.jpeg"
-    },
-    {
+      },
+      {
         "type": "image",
         "src": "bilde-02.jpeg"
-    },
-    {
+      },
+      {
         "type": "image",
         "src": "bilde-03.jpeg"
-    },
-    {
+      },
+      {
         "type": "image",
         "src": "bilde-04.jpeg"
-    }
-],
+      }
+    ],
     "title": "Debutalbumslipp med Hoggormr",
     "date": "2026-11-20",
     "time": "19:30",
