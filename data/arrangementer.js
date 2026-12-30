@@ -2,6 +2,17 @@
 // Fjern eller legg til valgfrie felt etter behov. Behold en unik id per arrangement.
 // Valgfritt media-felt: se README. Filer legges i assets/arrangementer/<id>/.
 window.SMT_ARRANGEMENTER = [
+    {
+    "id": "videokavalkade-metallquiz-2027",
+    "poster": "plakat-quiz.png",
+    "title": "Metallkveld: Videokavalkade og metallquiz",
+    "date": "2027-01-22",
+    "time": "19:30",
+    "venue": "Alfred",
+    "summary": "Metallquiz og et tilbakeblikk på metallåret i Sauda 2026!",
+    "lead": "Vi sparker i gang det nye året med metallquiz og et tilbakeblikk på metallåret i Sauda 2026!",
+    "description": "Rune varter opp med metallquiz. Du trenger verken å være et metall-leksikon eller quizmester for å delta. Bare kom for å ha det kjekt! Vi setter sammen lag på kvelden, så det er bare å møte opp, enten du kommer alene eller med venner.\n\nVi har også satt sammen en video med små og store øyeblikk fra 2026, for det er mye å feire fra året som gikk!\n\nSom alltid blir det rå musikk og godt selskap på metallkveld!\n\nGratis inngang, alle er velkomne."
+  },
   {
     "id": "metalljulebord-2026",
     "media": [
