@@ -11,7 +11,7 @@ window.SMT_ARRANGEMENTER = [
     "venue": "Alfred",
     "summary": "Metallquiz og et tilbakeblikk på metallåret i Sauda 2026!",
     "lead": "Vi sparker i gang det nye året med metallquiz og et tilbakeblikk på metallåret i Sauda 2026!",
-    "description": "Rune varter opp med metallquiz. Du trenger verken å være et metall-leksikon eller quizmester for å delta. Bare kom for å ha det kjekt! Vi setter sammen lag på kvelden, så det er bare å møte opp, enten du kommer alene eller med venner.\n\nVi har også satt sammen en video med små og store øyeblikk fra 2026, for det er mye å feire fra året som gikk!\n\nSom alltid blir det rå musikk og godt selskap på metallkveld!\n\nGratis inngang, alle er velkomne."
+    "description": "Rune varter opp med metallquiz.\n\nDu trenger verken å være et metall-leksikon eller quizmester for å delta. Bare kom for å ha det kjekt! \n\n Vi setter sammen lag på kvelden, så det er bare å møte opp, enten du kommer alene eller med venner.\n\nVi har også satt sammen en video med små og store øyeblikk fra 2026, for det er mye å feire fra året som gikk!\n\nSom alltid blir det rå musikk og godt selskap på metallkveld!\n\nGratis inngang, alle er velkomne."
   },
   {
     "id": "metalljulebord-2026",
